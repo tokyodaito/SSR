@@ -4,8 +4,10 @@ When designing or redesigning any UI screen (WebApp onboarding, paywall, landing
 
 ## Stage 1 — Assemble Task-Specific `references/` FIRST
 Before writing any UI code:
-1. Create a task-specific folder: `.agent-runs/design-refs/<task-slug>/`
-2. Collect **2–4 visual references** for that exact screen type (e.g., Cal AI / Yazio / Apple Health / Duolingo / top mobile SaaS screens — via real screenshots or web references).
+1. Create a task-specific folder: `references/<task-slug>/`
+2. Collect **2–4 real production screenshots** (NEVER AI-generated mockups) for that exact screen type:
+   - **Onboarding steps, sliders, charts, flows:** [Mobbin](https://mobbin.com) (via Mobbin MCP / REST API or exported screens from Cal AI, YAZIO, Duolingo, Headspace, Lifesum)
+   - **Paywalls, trials, pricing cards:** [PaywallScreens (Superwall)](https://paywallscreens.com) and [Adapty Paywall Library](https://adapty.io/paywall-library)
 3. Write a short `design-spec.md` in that folder extracting:
    - Visual anchor & focal hierarchy (what the eye hits in 1 second)
    - Typography scale & text density cap
