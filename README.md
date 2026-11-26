@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="assets/logo.png" alt="NumenLabs logo" width="160">
+</p>
+
 # SSR Panel — Synthetic Consumer Panel, Pairwise A/B & Visual Design Critique
+
+**Разработка [NumenLabs](https://github.com/tokyodaito)** · Developed by **NumenLabs**
 
 Zero-dependency Node.js CLI for product & UI evaluation powered by multimodal LLMs (`gemini-4-hydrogen`, `glm-5.3-flash`, etc.):
 
