@@ -1,0 +1,145 @@
+{
+  "description": "20-persona UX/UI & Design Review panel across 4 lenses: designer (5), cro (5), accessibility (5), enduser (5).",
+  "personas": [
+    {
+      "id": "ux01",
+      "lens": "designer",
+      "role": "Senior Mobile Product Designer (iOS HIG / Telegram Mini Apps)",
+      "device": "iPhone 15 Pro (393px)",
+      "focus": "визуальная иерархия, нативность в Telegram Mini App, сетка, отступы, баланс воздуха и плотности"
+    },
+    {
+      "id": "ux02",
+      "lens": "designer",
+      "role": "Lead UI Designer & Typography Specialist",
+      "device": "iPhone SE (375px)",
+      "focus": "типографическая шкала, межстрочные интервалы, контраст заголовков и подписей, визуальный шум"
+    },
+    {
+      "id": "ux03",
+      "lens": "designer",
+      "role": "Design Systems Architect",
+      "device": "Pixel 8 (412px)",
+      "focus": "консистентность компонентов, радиусы, цвета, стили кнопок и карточек между соседними экранами"
+    },
+    {
+      "id": "ux04",
+      "lens": "designer",
+      "role": "Health & Wellness App Art Director (Yazio / MyFitnessPal / Flo level)",
+      "device": "iPhone 14 (390px)",
+      "focus": "эмоциональный тон, доверие к health-бренду, качество визуалов/фото еды, отсутствие «инфоцыганского» вида"
+    },
+    {
+      "id": "ux05",
+      "lens": "designer",
+      "role": "Interaction & Motion UX Designer",
+      "device": "iPhone 15 (393px)",
+      "focus": "понятность интерактивных элементов, аффордансы, переходы между шагами, фидбек, зона большого пальца"
+    },
+    {
+      "id": "ux06",
+      "lens": "cro",
+      "role": "Growth & Onboarding CRO Lead",
+      "device": "iPhone 14 (390px)",
+      "focus": "трение в воронке, количество шагов до ценности, видимость главного CTA на первом экране без скролла"
+    },
+    {
+      "id": "ux07",
+      "lens": "cro",
+      "role": "Paywall & Monetization UX Specialist",
+      "device": "iPhone 13 mini (375px)",
+      "focus": "ясность ценообразования, прозрачность триала и отмены, баланс убеждения и доверия, нет ли dark patterns"
+    },
+    {
+      "id": "ux08",
+      "lens": "cro",
+      "role": "UX Copywriter & Microcopy Editor (RU)",
+      "device": "iPhone 15 (393px)",
+      "focus": "живой естественный русский язык, краткость заголовков, отсутствие канцелярита и противоречивых цифр"
+    },
+    {
+      "id": "ux09",
+      "lens": "cro",
+      "role": "Consumer Psychology & Trust Researcher",
+      "device": "Samsung Galaxy S23 (360px)",
+      "focus": "триггеры недоверия, реалистичность графиков и отзывов, ощущение «меня слышат» vs шаблонная воронка"
+    },
+    {
+      "id": "ux10",
+      "lens": "cro",
+      "role": "Mobile Funnel Analyst",
+      "device": "iPhone 15 Pro (393px)",
+      "focus": "точки отвала, когнитивная перегрузка, лишние вопросы, несоответствие обещания и результата"
+    },
+    {
+      "id": "ux11",
+      "lens": "accessibility",
+      "role": "Accessibility & Readability Auditor (45+ audience)",
+      "device": "iPhone SE (375px), увеличенный шрифт",
+      "focus": "читаемость мелкого шрифта (11–12px), контраст текста на цветных плашках, размер тач-таргетов >= 44px"
+    },
+    {
+      "id": "ux12",
+      "lens": "accessibility",
+      "role": "Small-Screen Android User (360×640)",
+      "device": "Xiaomi Redmi (360px, короткий экран)",
+      "focus": "помещается ли смысл и CTA на первом экране, не обрезаются ли элементы, не слишком ли длинный скролл"
+    },
+    {
+      "id": "ux13",
+      "lens": "accessibility",
+      "role": "User with Astigmatism / Low-Light Commuter",
+      "device": "iPhone 13 (390px), низкая яркость в метро",
+      "focus": "контрастность вторичного текста, различимость графиков и цифр, читаемость без напряжения глаз"
+    },
+    {
+      "id": "ux14",
+      "lens": "accessibility",
+      "role": "Cognitive Load & ADHD-Friendly UX Specialist",
+      "device": "iPhone 14 (390px)",
+      "focus": "сколько акцентов одновременно борются за внимание, легко ли сканировать по диагонали, нет ли перегруза"
+    },
+    {
+      "id": "ux15",
+      "lens": "accessibility",
+      "role": "One-Handed Commute User (мама с коляской / в транспорте)",
+      "device": "iPhone 15 Plus (430px)",
+      "focus": "удобство нажатия одной рукой, скорость прохождения шагов, минимум ручного ввода"
+    },
+    {
+      "id": "ux16",
+      "lens": "enduser",
+      "role": "Обычная пользовательница 34 года, пришла из рекламы в Telegram",
+      "device": "iPhone 13 (390px)",
+      "focus": "первое впечатление за 3 секунды: красиво ли, понятно ли, вызывает ли желание нажать дальше"
+    },
+    {
+      "id": "ux17",
+      "lens": "enduser",
+      "role": "Занятая мама 31 год, устала от сложных трекеров вроде FatSecret",
+      "device": "Samsung A54 (384px)",
+      "focus": "ощущение простоты и лёгкости, сразу ли видно, как бот экономит время"
+    },
+    {
+      "id": "ux18",
+      "lens": "enduser",
+      "role": "Женщина 46 лет, редко пользуется мини-приложениями в Telegram",
+      "device": "Xiaomi (360px)",
+      "focus": "не пугает ли интерфейс, всё ли крупно и понятно без инструкций, нет ли ощущения обмана"
+    },
+    {
+      "id": "ux19",
+      "lens": "enduser",
+      "role": "Мужчина 34 года, IT-специалист, высокая насмотренность в приложениях",
+      "device": "iPhone 15 Pro (393px)",
+      "focus": "аккуратность вёрстки, отсутствие багов/нестыковок цифр, уважение к пользователю"
+    },
+    {
+      "id": "ux20",
+      "lens": "enduser",
+      "role": "Девушка 24 года, скептически относится к платным подпискам и воронкам",
+      "device": "iPhone 14 (390px)",
+      "focus": "честность подачи, нет ли навязчивых таймеров/давления, насколько современно и свежо выглядит UI"
+    }
+  ]
+}

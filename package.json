@@ -1,0 +1,17 @@
+{
+  "name": "ssr-panel",
+  "version": "1.0.0",
+  "description": "Synthetic Consumer Panel (Semantic Similarity Rating), Counterbalanced Pairwise A/B Testing, and Reference-Anchored Visual Design Critique CLI.",
+  "type": "module",
+  "bin": {
+    "ssr-panel": "./bin/ssr.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tokyodaito/SSR.git"
+  }
+}
